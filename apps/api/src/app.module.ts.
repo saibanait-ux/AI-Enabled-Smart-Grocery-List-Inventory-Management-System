@@ -1,0 +1,11 @@
+import { Module } from "@nestjs/common";
+import { GroceryController } from "./grocery.controller";
+import { GroceryService } from "./grocery.service";
+import { ModulesModule } from "./modules.module";
+
+@Module({
+  imports: [ModulesModule],
+  controllers: [GroceryController],
+  providers: [GroceryService]
+})
+export class AppModule {}
