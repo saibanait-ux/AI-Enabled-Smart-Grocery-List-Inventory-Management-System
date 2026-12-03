@@ -1,0 +1,15 @@
+AI-Enabled-Smart-Grocery-List-Inventory-Management/
+│
+├── main.py
+├── README.md
+├── requirements.txt
+├── .gitignore
+│
+├── data/
+│   └── .gitkeep
+│
+├── outputs/
+│   └── .gitkeep
+│
+└── images/
+    └── .gitkeep
