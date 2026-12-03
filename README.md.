@@ -1,0 +1,101 @@
+# AI-Enabled Smart Grocery List & Inventory Management System
+
+A Python-based smart grocery inventory and shopping management application designed to help households, hostels, roommates, small cafés and canteens manage grocery stock, monitor expiry dates, track prices and plan restocking.
+
+## Project Overview
+
+The system combines inventory tracking, automated alerts, price history, consumption analysis and aisle-based shopping lists in one application.
+
+It uses Python and SQLite to provide a simple, practical student demonstration of an industry-oriented inventory management solution.
+
+## Key Features
+
+- **Inventory Management:** Add grocery products and manage quantities.
+- **Expiry Monitoring:** Identify expired products and items approaching expiry.
+- **Low-Stock Alerts:** Highlight products that need restocking.
+- **Smart Shopping List:** Organize restocking items by store aisle.
+- **Price Tracker:** Store price history and display price trends.
+- **Consumption Analysis:** Estimate remaining stock using recorded usage.
+- **Barcode Demo:** Demonstrate sample barcode-based product lookup.
+- **Receipt Demo:** Show a simulated grocery receipt import.
+- **CSV Reports:** Export inventory and price history reports.
+- **Dashboard:** View important inventory statistics.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Application development |
+| SQLite | Database management |
+| CSV | Report generation |
+| DateTime | Expiry and usage calculations |
+| SQL | Inventory and price queries |
+
+## Project Structure
+
+```text
+AI-Enabled-Smart-Grocery-List-Inventory-Management/
+│
+├── main.py
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── data/
+├── outputs/
+└── images/
+```
+
+## How to Run
+
+1. Install Python 3.9 or later.
+2. Download or clone this repository.
+3. Open the project folder.
+4. Run:
+
+```bash
+python main.py
+```
+
+No external Python packages are required.
+
+## Sample Data
+
+The application automatically creates a local SQLite database and inserts sample grocery products, price records and consumption history on its first run.
+
+## Output Reports
+
+The application can generate:
+
+- `outputs/inventory_report.csv`
+- `outputs/price_history.csv`
+
+## Business Applications
+
+- Household grocery planning.
+- Hostel and student mess procurement.
+- Small café inventory management.
+- Tiffin and meal-preparation services.
+- Canteen stock monitoring.
+- Small-business inventory management.
+
+## Future Enhancements
+
+- Real barcode scanning integration.
+- OCR-based receipt processing.
+- AI-based demand forecasting.
+- Shared household accounts.
+- Email and mobile notifications.
+- Web dashboard and installable PWA.
+- Cloud database and API integration.
+
+## Important Project Note
+
+This is a student demonstration using local SQLite storage and rule-based recommendations. Barcode lookup and receipt import are simulated. It does not currently provide real OCR, external barcode services, cloud synchronization, multi-user authentication or a production PWA.
+
+## Learning Outcomes
+
+This project demonstrates practical knowledge of Python programming, SQL, database operations, inventory management, data analysis, automation logic and report generation.
+
+## Author
+
+Developed as an industry-oriented student project.
