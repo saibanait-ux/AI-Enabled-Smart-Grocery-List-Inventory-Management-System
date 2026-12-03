@@ -1,0 +1,19 @@
+services:
+  api:
+    build: ./apps/api
+    ports:
+      - "3000:3000"
+
+  ingest:
+    build: ./apps/ingest
+    ports:
+      - "8001:8001"
+
+  web:
+    build: ./apps/web
+    ports:
+      - "3001:3000"
+    depends_on:
+      - api
+      - ingest
+      
